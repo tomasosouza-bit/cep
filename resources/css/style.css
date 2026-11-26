@@ -15,7 +15,7 @@ h1 {
     font-weight: 1000;
 }
 
-div {
+.div1 {
     background-color: #4d694e;
     text-align: left;
     color: #fff3d5;
@@ -47,4 +47,56 @@ body {
 
 span {
     font-weight: 1000;
+}
+.decoracoes {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.predio {
+    position: absolute;
+    width: 110px;
+    opacity: 0.25;
+}
+
+/* Posições e rotações */
+
+.p1 {
+    top: 8%;
+    left: 10%;
+    transform: rotate(-12deg);
+}
+
+.p2 {
+    top: 15%;
+    right: 12%;
+    transform: rotate(15deg);
+    width: 140px;
+}
+
+.p3 {
+    bottom: 10%;
+    left: 8%;
+    transform: rotate(8deg);
+    width: 130px;
+}
+
+.p4 {
+    bottom: 12%;
+    right: 10%;
+    transform: rotate(-18deg);
+}
+
+.p5 {
+    top: 45%;
+    left: 3%;
+    transform: rotate(20deg);
+    width: 90px;
+}
+
+.div2 {
+    position: relative;
+    z-index: 1;
 }
