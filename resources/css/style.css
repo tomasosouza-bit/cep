@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Chango&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Rubik+Spray+Paint&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Slackey&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oi&family=Slackey&display=swap');
+
+
+@font-face {
+    font-family: "Dorige";
+    src: url("../fonts/DorigeItalic.woff2") format("woff2");
+    font-style: italic;
+}
+
+h1 {
+    font-family: "Slackey", serif;
+    font-style: italic;
+    font-weight: 1000;
+}
+
+div {
+    background-color: #4d694e;
+    text-align: left;
+    color: #fff3d5;
+    width: 600px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Google Sans';
+    flex-direction: column;
+    border-radius: 7px;
+    box-shadow: 16px 15px 5px black;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fff3d5;
+    background-image:
+        linear-gradient(to right, #4d694e 1px, transparent 1px),
+        linear-gradient(to bottom, #4d694e 1px, transparent 1px);
+    background-size: 40px 40px;
+   
+}
+
+span {
+    font-weight: 1000;
+}
